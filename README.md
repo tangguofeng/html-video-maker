@@ -1,5 +1,3 @@
-# html-video-maker
-A free online tool for converting HTML, CSS, and JavaScript animations into MP4 videos directly in your browser.
 # HTML Video Maker
 
 **HTML Video Maker** is a free online tool that lets developers convert HTML, CSS, and JavaScript animations into MP4 videos directly in their browser.
